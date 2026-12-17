@@ -18,7 +18,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nsozturk/akakce-mcp.git"
+    "url": "git+https://github.com/ismet/akakce-mcp.git"
   },
   "keywords": [
     "mcp",
@@ -33,11 +33,17 @@
     "ai-agent"
   ],
   "author": "Enes Öztürk",
+  "contributors": [
+    {
+      "name": "Ismet Togay",
+      "url": "https://github.com/ismet"
+    }
+  ],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/nsozturk/akakce-mcp/issues"
+    "url": "https://github.com/ismet/akakce-mcp/issues"
   },
-  "homepage": "https://nsozturk.github.io/akakce-mcp/",
+  "homepage": "https://github.com/ismet/akakce-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
     "zod": "^3.23.8"

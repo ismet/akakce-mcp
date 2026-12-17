@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nsozturk/akakce-mcp"><img src="https://img.shields.io/badge/version-1.0.0-cb3837?logo=npm" alt="version: 1.0.0"></a>
+  <a href="https://github.com/ismet/akakce-mcp"><img src="https://img.shields.io/badge/version-1.0.0-cb3837?logo=npm" alt="version: 1.0.0"></a>
   <img src="https://img.shields.io/badge/Node.js-18+-339933?logo=node.js&logoColor=white" alt="Node Floor">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Bot%20Defense-Akamai%20Safe-10b981" alt="Bot Defense">
@@ -17,6 +17,8 @@
 </p>
 
 ---
+
+> **Maintained fork.** This repository is a fork of [`nsozturk/akakce-mcp`](https://github.com/nsozturk/akakce-mcp), maintained by [Ismet Togay](https://github.com/ismet). Original authorship, the MIT license, and attribution are retained. Upstream documentation: [nsozturk.github.io/akakce-mcp](https://nsozturk.github.io/akakce-mcp/).
 
 **akakce-mcp** is a free, open-source Model Context Protocol (MCP) server for [Akakçe](https://www.akakce.com) that equips AI agents with real-time Turkish price comparison, multi-seller market intelligence, and automated price drop alerts.
 
